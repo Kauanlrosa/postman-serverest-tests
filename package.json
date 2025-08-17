@@ -4,8 +4,8 @@
   "description": "Exercício de testes de API - Módulo 13 EBAC",
   "main": "index.js",
   "scripts": {
-    "test": "newman run ExercíciotestedeAPI.postman_collection.json --reporters cli,htmlextra --reporter-htmlextra-export newman-report.html",
-    "test:ci": "newman run ExercíciotestedeAPI.postman_collection.json --reporters cli,htmlextra,junit --reporter-htmlextra-export newman-reports/newman-report.html --reporter-junit-export newman-reports/newman-report.xml",
+    "test": "newman run ExercicioTesteDeAPI.postman_collection.json --reporters cli,htmlextra --reporter-htmlextra-export newman-report.html",
+    "test:ci": "newman run ExercicioTesteDeAPI.postman_collection.json --reporters cli,htmlextra,junit --reporter-htmlextra-export newman-reports/newman-report.html --reporter-junit-export newman-reports/newman-report.xml",
     "install-newman": "npm install -g newman newman-reporter-htmlextra",
     "setup": "npm run install-newman"
   },

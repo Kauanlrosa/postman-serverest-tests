@@ -4,7 +4,7 @@ pipeline {
     environment {
         // Definindo variáveis de ambiente para o pipeline
         NEWMAN_VERSION = 'latest'
-        COLLECTION_FILE = 'ExercíciotestedeAPI.postman_collection.json'
+        COLLECTION_FILE = 'ExercicioTesteDeAPI.postman_collection.json'
         REPORT_DIR = 'newman-reports'
         HTML_REPORT = 'newman-report.html'
         JUNIT_REPORT = 'newman-report.xml'
